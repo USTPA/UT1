@@ -1,1 +1,19 @@
+{
+  "name": "SilentCam AI",
+  "short_name": "SilentCam",
+  "description": "타이머와 Gemini AI 질문 기능이 포함된 무음 카메라 웹앱",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
 
